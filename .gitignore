@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+# Generated at startup by railway.toml — no need to track
+saved_models/
+data/synthetic_students.csv
